@@ -2,7 +2,7 @@
  * Schema defination
  */
 
-// Mongiise, schema
+// Mongoose, schema
 const userSchema = new mongoose.Schema({
     name: {
         type: String,
